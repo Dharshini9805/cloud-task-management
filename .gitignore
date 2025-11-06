@@ -1,0 +1,26 @@
+# Ignore build and dependency folders
+node_modules/
+dist/
+build/
+
+# Ignore Lambda deployment packages
+*.zip
+
+# Ignore environment and secret files
+.env
+*.pem
+*.key
+*.p12
+*.cer
+*.crt
+*.json
+
+# Ignore log files
+logs/
+*.log
+
+# Ignore IDE/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
